@@ -6,6 +6,7 @@ use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\Bike;
+use App\Models\Booking;
 
 class DatabaseSeeder extends Seeder
 {
